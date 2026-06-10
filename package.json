@@ -1,0 +1,27 @@
+{
+  "name": "strixplaywright",
+  "version": "1.0.0",
+  "description": "AI-assisted Playwright framework for automated XSS penetration testing.",
+  "type": "module",
+  "main": "src/cli.js",
+  "bin": {
+    "strix-xss": "./src/cli.js"
+  },
+  "scripts": {
+    "scan:xss": "node ./src/cli.js",
+    "check": "node --check ./src/cli.js",
+    "demo:app": "node ./examples/vulnerable-xss-app.js"
+  },
+  "keywords": [
+    "playwright",
+    "xss",
+    "security",
+    "pentest",
+    "ai"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.54.2"
+  }
+}

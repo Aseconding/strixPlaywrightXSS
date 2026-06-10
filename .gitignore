@@ -1,0 +1,4 @@
+# Ignore installed dependencies and generated reports
+node_modules/
+reports/
+playwright-report/
